@@ -4,7 +4,7 @@ Live chat for your WordPress site. See who is online and on which page, and answ
 
 ## Install
 
-1. Download [chatwaw.zip](https://github.com/m-rejafellah/chatwaw-wordpress/releases/latest/download/chatwaw.zip).
+1. Download [chatwaw.zip](https://github.com/m-rejafellah/chatwaw-wordpress/raw/main/chatwaw.zip).
 2. In WordPress, open **Plugins > Add Plugin > Upload Plugin**, choose the file, then install and activate it.
 3. Open **ChatWaw > Settings** and press **Connect to ChatWaw**. Log in or create a free account, and confirm.
 
