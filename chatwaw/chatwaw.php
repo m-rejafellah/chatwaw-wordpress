@@ -1,7 +1,7 @@
 <?php
 /**
  * Plugin Name:       ChatWaw
- * Plugin URI:        https://chatwaw.io
+ * Plugin URI:        https://github.com/m-rejafellah/chatwaw-wordpress
  * Description:       Live chat for your site. See who is online and on which page, and answer your visitors from inside WordPress.
  * Version:           0.3.1
  * Requires at least: 5.8
