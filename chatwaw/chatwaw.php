@@ -3,7 +3,7 @@
  * Plugin Name:       ChatWaw
  * Plugin URI:        https://github.com/m-rejafellah/chatwaw-wordpress
  * Description:       Live chat for your site. See who is online and on which page, and answer your visitors from inside WordPress.
- * Version:           0.3.1
+ * Version:           0.3.2
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            ChatWaw
@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'CHATWAW_VERSION', '0.3.1' );
+define( 'CHATWAW_VERSION', '0.3.2' );
 define( 'CHATWAW_OPTION', 'chatwaw_settings' );
 define( 'CHATWAW_WIDGET_URL', 'https://cdn.chatwaw.io/widget.js' );
 define( 'CHATWAW_APP_URL', 'https://app.chatwaw.io' );
@@ -383,6 +383,7 @@ function chatwaw_script_tag( $tag, $handle ) {
 		return '';
 	}
 	// Built from scratch so no other plugin's attributes can end up on the tag.
-	return '<script src="' . esc_url( CHATWAW_WIDGET_URL ) . '" data-key="' . esc_attr( $settings['key'] ) . '" async></script>' . "\n"; // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedScript
+	// The extra attributes ask cache plugins (LiteSpeed, WP Rocket, Cloudflare) not to merge or delay it: merged, it loses its key.
+	return '<script src="' . esc_url( CHATWAW_WIDGET_URL ) . '" data-key="' . esc_attr( $settings['key'] ) . '" async data-no-optimize="1" data-no-defer="1" data-no-minify="1" data-cfasync="false" nowprocket></script>' . "\n"; // phpcs:ignore WordPress.WP.EnqueuedResources.NonEnqueuedScript
 }
 add_filter( 'script_loader_tag', 'chatwaw_script_tag', 10, 2 );

@@ -4,7 +4,7 @@ Tags: live chat, chat, customer support, chat widget
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.1
+Stable tag: 0.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -45,6 +45,9 @@ In your ChatWaw dashboard, on the install screen. You can paste the key or the w
 The script is small and loads asynchronously, after your page.
 
 == Changelog ==
+
+= 0.3.2 =
+* The chat now shows on sites whose cache plugin merges or delays scripts (LiteSpeed Cache, WP Rocket).
 
 = 0.3.1 =
 * Tested with WordPress 7.2.
